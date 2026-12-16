@@ -5,10 +5,11 @@ Vítej v tomto kraji, dobrodruhu! Obyvatelé jsou trápeni příšerami, a pro
 Jen buď EPIC je kompetitivní hra pro 2–4 hráče. Hráč se střídá v tazích s ostatními hráči. Posouvá svou figurku po mapě, bojuje s příšerami a plní úkoly. Hraje karty zbraní a kouzelných předmětů. Bojem s příšerami a plněním úkolů získává vítězné body. Jedna hra trvá přibližně 40 minut.
 
 +++
-Každá kapitola pravidel má tři části pro snadnější orientaci. Samotný text pravidel. Potom upřesnění pravidel, které odpoví na otázky, které čtenář může mít. A nakonec průvodní text. 
+Každá kapitola pravidel má tři části pro snadnější orientaci. Samotný text pravidel. Potom upřesnění pravidel, které odpoví na otázky, které čtenář může mít. A nakonec komentáře průvodců.
 
 Flavour:
-Vítej, na cestě dobrodruhů. Brzy se naučíš, že stejně jako statečnost, je důležitě být ve svých skutcích co nejvíc EPIC. My, jsme na této cestě již dlouho a tak se ti budem snažit, ve tvých prvních krocích radit. Je to život plný akce. Kouzelný předmět vystřídá legendární zbraň a krajina je zase o jednu příšeru bezpečnější. Tvé činny jsou rychlé, a přesto stojí za to, každý dobře promyslet.
+Vítej, na cestě dobrodruhů. Brzy se naučíš, že stejně jako statečnost, je důležitě být ve svých skutcích co nejvíc EPIC, ať si tě lidé všimnou. Aby si to měl na začítku aspoň o trochu snazší, zkusím ti s Ariou chvíli radit.
+Moc si Joachima neber, je zbytečně dramatický. Život dobrodruha je samá akce, to je pravda. Kouzelný předmět vystřídá legendární zbraň a krajina je zase o jednu příšeru bezpečnější. Přesto stojí za to, si každý krok vždy dobře promyslet.
 
 # Herní prvky
 
@@ -21,8 +22,8 @@ Hráč drží na ruce karty zbraní, předmětů a úkolů. Má na ruce také d
 Hra obsahuje 40 polí mapy (5 speciálních), 6 figurek postav, 44 žetonů příšer, 36 vítězných bodů, 11 miniatur hor a 2 velké skály. Dále obsahuje 4 balíčky po 23 kartách zbraní, 22 karet předmětů, 24 karet úkolů, 8 karet příběhu, 11 karet nápovědy a tato pravidla.
 
 Flavour:
-Informace o tom, co leží na mapě, kde stojí figurky a kde jsou příšery, jsou veřejné. Karty na ruce hráče jsou tajné. Hráč je ukáže pouze tehdy, když to pravidla výslovně nařizují.
-Speciální pole mapy se poznají podle odlyšné zadní strany. Ve hře je šest figurek, aby si mohl opravdu každý vybrat, i když je hra jen pro čtyři hráče.
+Informace o tom, co leží na mapě, kde stojí figurky a kde jsou příšery, jsou veřejné. Karty na ruce jsou tajné. Ukážeš je pouze tehdy, když to pravidla výslovně nařizují.
+Speciální pole mapy se poznají podle odlyšné zadní strany. Ve hře je šest figurek, aby si každý mohl vybrat, i když je hra jen pro čtyři hráče.
 
 # Příšery a zbraně
 

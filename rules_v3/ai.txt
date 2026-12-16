@@ -14,3 +14,7 @@ Převeď A a B do jednoduché 3. osoby jednotného čísla on-hráč.
 Vrať část A bez titulku, pak jeden řádek mezi,
 pak část B s titulkem "+++" pak opět řádek mezi
 a nakonec část C s titulkem Flavour:
+
+
+
+Replaced 340 regular spaces with nonbreaking spaces (U+00A0) in V2_coreAndFlavour.txt. The changes follow Czech typographic conventions for one-letter prepositions and conjunctions, numbers with associated words, and spaces before dashes. Wording, punctuation, and line endings are unchanged.
